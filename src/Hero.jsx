@@ -77,6 +77,11 @@ export default function Hero({ language, setLanguage, isRTL, theme, onToggleThem
           <span className="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400" />
           {t('hero.location')}
         </div>
+        <RtlText
+          tag="p"
+          text={t('hero.availability')}
+          className="mt-2 text-sm font-medium text-emerald-300"
+        />
       </div>
     </header>
   );

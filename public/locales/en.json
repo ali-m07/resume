@@ -31,12 +31,13 @@
         "label": "Production services shipped"
       }
     ],
-    "location": "Open to international relocation & remote",
+    "location": "Location: Türkiye",
     "download": "Download PDF",
     "print": "Print / Save as PDF",
     "languageMenu": "Language",
     "themeLight": "Switch to light mode",
-    "themeDark": "Switch to dark mode"
+    "themeDark": "Switch to dark mode",
+    "availability": "Actively seeking Solutions Architect roles in Türkiye and international opportunities. Open to remote work and relocation."
   },
   "contact": {
     "title": "Contact",
@@ -48,7 +49,7 @@
   },
   "aboutMe": {
     "title": "Summary",
-    "text": "Driven Solutions Architect with 5+ years of experience delivering end-to-end cloud-native platforms, enterprise AI systems, and LLM automation—from requirements scoping to high-scale resilience and production deployment. I view organizational friction as structural technical debt; my approach is to accurately diagnose the root friction first, then build deep, highly optimized core services where execution matters most. Backed by a PhD candidacy in Futures Studies and an MBA, my technical stack is anchored in Kubernetes, Helm, CI/CD, Python, n8n, and production AI architectures (RAG, LangChain). At Snapp, I engineered production LLM automations, streamlined core workflow integrations, and governed the enterprise Jira platform architecture.",
+    "text": "<strong>Actively seeking Solutions Architect roles in Türkiye and international opportunities. Open to remote work and relocation.</strong><br/><br/>Driven Solutions Architect with 5+ years of experience delivering end-to-end cloud-native platforms, enterprise AI systems, and LLM automation—from requirements scoping to high-scale resilience and production deployment. I view organizational friction as structural technical debt; my approach is to accurately diagnose the root friction first, then build deep, highly optimized core services where execution matters most. Backed by a PhD candidacy in Futures Studies and an MBA, my technical stack is anchored in Kubernetes, Helm, CI/CD, Python, n8n, and production AI architectures (RAG, LangChain). At Snapp, I engineered production LLM automations, streamlined core workflow integrations, and governed the enterprise Jira platform architecture.",
     "pillars": [
       {
         "title": "Strategic Foresight",

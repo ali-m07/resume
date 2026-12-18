@@ -31,12 +31,13 @@
         "label": "Prodüksiyon hizmeti teslim edildi"
       }
     ],
-    "location": "Uluslararası taşınmaya ve uzaktan çalışmaya açık",
+    "location": "Konum: Türkiye",
     "download": "PDF indir",
     "print": "Yazdır / PDF olarak kaydet",
     "languageMenu": "Dil",
     "themeLight": "Açık mod",
-    "themeDark": "Koyu mod"
+    "themeDark": "Koyu mod",
+    "availability": "Türkiye’de Solutions Architect pozisyonları ve uluslararası fırsatlar için aktif olarak iş arıyorum. Uzaktan çalışmaya ve taşınmaya açığım."
   },
   "contact": {
     "title": "İletişim",
@@ -48,7 +49,7 @@
   },
   "aboutMe": {
     "title": "Özet",
-    "text": "Bulut-yerli (Cloud-native) platformlar, kurumsal yapay zekâ sistemleri ve LLM otomasyonlarının uçtan uca (End-to-End) tesliminde 5 yılı aşkın deneyime sahip Kıdemli Çözüm Mimarı (Solutions Architect). Gereksinimlerin kurgulanmasından ölçeklenebilirlik tasarımına ve canlıya alım (Deployment) stratejilerine kadar tüm süreçleri yönetiyorum. Kurumsal operasyonlardaki aksaklıkları yapısal bir teknik borç (Technical Debt) olarak görüyorum; yaklaşımım, önce asıl sorunu doğru teşhis etmek ve ardından yürütme derinliğinin kritik olduğu noktalarda temel servisleri inşa etmektir. Gelecek Çalışmaları (Futures Studies) alanındaki doktora adaylığım ve MBA geçmişimle desteklenen teknik uzmanlığım; Kubernetes, Helm, CI/CD, Python, n8n ve prodüksiyon seviyesindeki yapay zekâ mimarilerinden (RAG, LangChain) oluşmaktadır. Snapp'te canlı ortam LLM otomasyonlarını hayata geçirdim, kurumsal iş akışı entegrasyonlarını yönettim ve Jira platform mimarisine liderlik ettim.",
+    "text": "<strong>Türkiye’de Solutions Architect pozisyonları ve uluslararası fırsatlar için aktif olarak iş arıyorum. Uzaktan çalışmaya ve taşınmaya açığım.</strong><br/><br/>Bulut-yerli (Cloud-native) platformlar, kurumsal yapay zekâ sistemleri ve LLM otomasyonlarının uçtan uca (End-to-End) tesliminde 5 yılı aşkın deneyime sahip Kıdemli Çözüm Mimarı (Solutions Architect). Gereksinimlerin kurgulanmasından ölçeklenebilirlik tasarımına ve canlıya alım (Deployment) stratejilerine kadar tüm süreçleri yönetiyorum. Kurumsal operasyonlardaki aksaklıkları yapısal bir teknik borç (Technical Debt) olarak görüyorum; yaklaşımım, önce asıl sorunu doğru teşhis etmek ve ardından yürütme derinliğinin kritik olduğu noktalarda temel servisleri inşa etmektir. Gelecek Çalışmaları (Futures Studies) alanındaki doktora adaylığım ve MBA geçmişimle desteklenen teknik uzmanlığım; Kubernetes, Helm, CI/CD, Python, n8n ve prodüksiyon seviyesindeki yapay zekâ mimarilerinden (RAG, LangChain) oluşmaktadır. Snapp'te canlı ortam LLM otomasyonlarını hayata geçirdim, kurumsal iş akışı entegrasyonlarını yönettim ve Jira platform mimarisine liderlik ettim.",
     "pillars": [
       {
         "title": "Stratejik Öngörü",
