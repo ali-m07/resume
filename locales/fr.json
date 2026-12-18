@@ -31,12 +31,13 @@
         "label": "Services en production livrés"
       }
     ],
-    "location": "Ouvert à la relocalisation internationale & remote",
+    "location": "Localisation : Türkiye",
     "download": "Télécharger en PDF",
     "print": "Imprimer / Enregistrer en PDF",
     "languageMenu": "Langue",
     "themeLight": "Mode clair",
-    "themeDark": "Mode sombre"
+    "themeDark": "Mode sombre",
+    "availability": "Je recherche activement un poste de Solutions Architect en Turquie et des opportunités internationales. Ouvert au travail à distance et à la mobilité internationale."
   },
   "contact": {
     "title": "Contact",
@@ -48,7 +49,7 @@
   },
   "aboutMe": {
     "title": "Profil",
-    "text": "Architecte Solutions chevronné avec plus de 5 ans d'expérience dans le déploiement de bout en bout (End-to-End) de plateformes cloud-native, de systèmes d'IA d'entreprise et d'automatisations basées sur les LLM ; du cadrage des besoins à la stratégie de résilience et de mise en production. Je considère les frictions organisationnelles comme une dette technique structurelle : ma méthode consiste à diagnostiquer d'abord le problème réel, puis à concevoir des services clés là onde la profondeur d'exécution est cruciale. Fort d'un doctorat (PhD) en cours en Études Prospectives et d'un MBA, mon expertise s'appuie sur Kubernetes, Helm, CI/CD, Python, n8n et les architectures d'IA (RAG, LangChain). Chez Snapp, j'ai orchestré des automatisations LLM en production, intégré des flux de travail complexes et gouverné l'architecture de la plateforme Jira.",
+    "text": "<strong>Je recherche activement un poste de Solutions Architect en Turquie et des opportunités internationales. Ouvert au travail à distance et à la mobilité internationale.</strong><br/><br/>Architecte Solutions chevronné avec plus de 5 ans d'expérience dans le déploiement de bout en bout (End-to-End) de plateformes cloud-native, de systèmes d'IA d'entreprise et d'automatisations basées sur les LLM ; du cadrage des besoins à la stratégie de résilience et de mise en production. Je considère les frictions organisationnelles comme une dette technique structurelle : ma méthode consiste à diagnostiquer d'abord le problème réel, puis à concevoir des services clés là onde la profondeur d'exécution est cruciale. Fort d'un doctorat (PhD) en cours en Études Prospectives et d'un MBA, mon expertise s'appuie sur Kubernetes, Helm, CI/CD, Python, n8n et les architectures d'IA (RAG, LangChain). Chez Snapp, j'ai orchestré des automatisations LLM en production, intégré des flux de travail complexes et gouverné l'architecture de la plateforme Jira.",
     "pillars": [
       {
         "title": "Prospective Stratégique",

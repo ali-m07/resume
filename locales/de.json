@@ -31,12 +31,13 @@
         "label": "Produktions-Services ausgeliefert"
       }
     ],
-    "location": "Offen für internationale Umzüge & Remote",
+    "location": "Standort: Türkiye",
     "download": "PDF herunterladen",
     "print": "Drucken / Als PDF speichern",
     "languageMenu": "Sprache",
     "themeLight": "Hellmodus",
-    "themeDark": "Dunkelmodus"
+    "themeDark": "Dunkelmodus",
+    "availability": "Ich suche aktiv nach Stellen als Solutions Architect in der Türkei und nach internationalen Möglichkeiten. Offen für Remote-Arbeit und einen Umzug."
   },
   "contact": {
     "title": "Kontakt",
@@ -48,7 +49,7 @@
   },
   "aboutMe": {
     "title": "Profil",
-    "text": "Erfahrener Solutions Architect mit mehr als 5 Jahren Praxis in der End-to-End-Bereitstellung von Cloud-Native-Plattformen, Enterprise-KI-Systemen und LLM-Automatisierungen – von der Anforderungsanalyse über die Skalierbarkeitsarchitektur bis hin zur Deployment-Strategie. Ich betrachte organisatorische Reibung als strukturelle technische Schulden; mein Ansatz ist es, das eigentliche Problem präzise zu diagnostizieren und Kernkapazitäten dort aufzubauen, wo es auf tiefgehende Umsetzung ankommt. Fundiert durch eine laufende Promotion (PhD Cand.) in Zukunftsforschung und einen MBA, umfasst mein Tech-Stack Kubernetes, Helm, CI/CD, Python, n8n sowie produktive KI-Architekturen (RAG, LangChain). Bei Snapp habe ich produktionsreife LLM-Automatisierungen implementiert, Enterprise-Workflows optimiert und die Jira-Plattformarchitektur strategisch gesteuert.",
+    "text": "<strong>Ich suche aktiv nach Stellen als Solutions Architect in der Türkei und nach internationalen Möglichkeiten. Offen für Remote-Arbeit und einen Umzug.</strong><br/><br/>Erfahrener Solutions Architect mit mehr als 5 Jahren Praxis in der End-to-End-Bereitstellung von Cloud-Native-Plattformen, Enterprise-KI-Systemen und LLM-Automatisierungen – von der Anforderungsanalyse über die Skalierbarkeitsarchitektur bis hin zur Deployment-Strategie. Ich betrachte organisatorische Reibung als strukturelle technische Schulden; mein Ansatz ist es, das eigentliche Problem präzise zu diagnostizieren und Kernkapazitäten dort aufzubauen, wo es auf tiefgehende Umsetzung ankommt. Fundiert durch eine laufende Promotion (PhD Cand.) in Zukunftsforschung und einen MBA, umfasst mein Tech-Stack Kubernetes, Helm, CI/CD, Python, n8n sowie produktive KI-Architekturen (RAG, LangChain). Bei Snapp habe ich produktionsreife LLM-Automatisierungen implementiert, Enterprise-Workflows optimiert und die Jira-Plattformarchitektur strategisch gesteuert.",
     "pillars": [
       {
         "title": "Strategische Vorausschau (Foresight)",
